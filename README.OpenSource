@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "hunspell_dictionaries",
+        "License": "MPL-1.1;GPL-2.0;GPL-3.0;LGPL-2.1;LGPL-3.0;Apache-2.0;MIT",
+        "License File": "LICENSE;LICENSE;LICENSE;LICENSE;LICENSE;LICENSE;LICENSE",
+        "Version Number": "cccf64a8acc951afe3f47fee023908e55699bc58",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/hunspell_dictionaries.git@cccf64a8acc951afe3f47fee023908e55699bc58",
+        "Description": "第三方软件hunspell_dictionaries，多语言拼写检查词典集合"
+    }
+]
